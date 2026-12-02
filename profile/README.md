@@ -11,7 +11,6 @@
 [![Website](https://img.shields.io/badge/Website-arklabai.com-2563eb?style=flat-square&logo=google-chrome&logoColor=white)](https://arklabai.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-arklabai-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/company/arklabai)
 [![YouTube](https://img.shields.io/badge/YouTube-@ArklabAI-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@ArklabAI)
-[![X](https://img.shields.io/badge/X-@ArklabAI-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/ArklabAI)
 [![Instagram](https://img.shields.io/badge/Instagram-@arklab.ai-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/arklab.ai/)
 [![Email](https://img.shields.io/badge/Email-team@arklabai.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:team@arklabai.com)
 
