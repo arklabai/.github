@@ -89,7 +89,6 @@ Our research arm ([arklabai.com/research](https://arklabai.com/research)) explor
 | **Travel AI** | Travel & Tourism | Conversational travel planner generating multi-destination itineraries and route optimizations |
 | **Chatply** | Compliance & Support | 24/7 AI regulatory compliance and business growth assistant |
 | **Acetdui AI** | Behavioral Health | Behavioral health assessment, compliance screening, and recovery support workflows |
-| **Doc On Time** | Medical Triage | Conversational appointment booking and symptom triage assistant |
 | **Smart Desk AI** | Content Creation | Long-form video to short-form social clip conversion platform |
 
 Explore all deployments at [arklabai.com/case-studies](https://arklabai.com/case-studies).
@@ -98,12 +97,56 @@ Explore all deployments at [arklabai.com/case-studies](https://arklabai.com/case
 
 ## Scale
 
-```text
-10+   AI Experts & Researchers
-50+   AI Deployments
-35M+  Users Impacted
-12+   Countries Served
-```
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="220">
+      <h1>35M+</h1>
+      <strong>Users Impacted</strong><br />
+      <sub>Across global AI products &amp; platforms</sub>
+    </td>
+    <td align="center" width="220">
+      <h1>50+</h1>
+      <strong>AI Deployments</strong><br />
+      <sub>Production agents, SaaS &amp; enterprise systems</sub>
+    </td>
+    <td align="center" width="220">
+      <h1>12+</h1>
+      <strong>Countries Served</strong><br />
+      <sub>Operating across USA, UAE &amp; Bangladesh</sub>
+    </td>
+    <td align="center" width="220">
+      <h1>10+</h1>
+      <strong>AI Experts</strong><br />
+      <sub>Researchers &amp; full-stack AI engineers</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="220">
+      <h1>99.99%</h1>
+      <strong>Cloud Uptime SLA</strong><br />
+      <sub>Multi-region Arklab Cloud reliability</sub>
+    </td>
+    <td align="center" width="220">
+      <h1>50+</h1>
+      <strong>Models Supported</strong><br />
+      <sub>Unified evaluation in Arklab Studio</sub>
+    </td>
+    <td align="center" width="220">
+      <h1>120K+</h1>
+      <strong>Privacy Rules</strong><br />
+      <sub>0ms native DNR protection in Sentry AI</sub>
+    </td>
+    <td align="center" width="220">
+      <h1>&lt; 1hr</h1>
+      <strong>Response SLA</strong><br />
+      <sub>24/7 enterprise monitoring &amp; support</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
