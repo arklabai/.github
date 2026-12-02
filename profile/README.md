@@ -20,7 +20,7 @@
 
 ## About Arklab AI
 
-**Arklab AI, Inc.** (`arklab.ai`) is an independent AI research lab and engineering firm exploring the synergy between **nature, humanity, and artificial intelligence**. Founded in 2023 and bootstrapped from 5,000 BDT, we build AI products, open-source developer tools, autonomous agentic systems, and enterprise machine learning infrastructure for teams across **Finance, Healthcare, and Education**.
+**Arklab AI, Inc.** (`arklab.ai`) is an independent AI research lab and engineering firm exploring the synergy between **nature, humanity, and artificial intelligence**. Founded March 10, 2024 and bootstrapped from 5,000 BDT, we build AI products, open-source developer tools, autonomous agentic systems, and enterprise machine learning infrastructure for teams across **Finance, Healthcare, and Education**.
 
 ---
 
@@ -31,7 +31,6 @@
 | --- | --- | --- |
 | **Sentry AI** | 100% free & open-source browser privacy shield and AI data defense: 120,000+ native C++ DNR rules (0ms latency), Mulberry32 PRNG anti-fingerprinting, anti-AI scraping headers & opt-out hub, cookie consent auto-decline, URL sanitizer, and local encrypted data broker vault. | [Website](https://arklabai.com/sentry) · [GitHub](https://github.com/arklabai/sentry) |
 | **Arklab Stats** | Browser-native statistical computation workstation replicating SPSS 27 capabilities: 15+ verified procedures (Descriptives, ANOVA, T-Tests, Regression, Factor Analysis), APA 7th edition tables, and an AI natural language assistant. | [Website](https://arklabai.com/stats) |
-| **IdeaLab** | AI-powered idea validation and innovation incubator for market opportunity analysis, architectural blueprints, model evaluation, and rapid prototyping. | [Website](https://arklabai.com/idealab) |
 
 ### For Developers & Open Source
 | Project | Description | Links |
@@ -65,12 +64,12 @@ Our research arm ([arklabai.com/research](https://arklabai.com/research)) invest
 
 ## Solutions & Enterprise Capabilities
 
-- **[Agentic Systems](https://arklabai.com/solutions/agentic-systems)** — Multi-agent workflow orchestration, customer operations, and domain-grounded automation
-- **[AI SaaS & Custom Engineering](https://arklabai.com/solutions/saas)** — Cloud-native multi-tenant SaaS, REST/GraphQL APIs, and [on-device AI mobile apps](https://arklabai.com/solutions/mobile-apps)
-- **[Enterprise Infrastructure](https://arklabai.com/enterprise)** — Dedicated support across **Odoo ERP**, **AWS** (Bedrock & SageMaker), **Google Cloud** (Vertex AI & BigQuery), **OpenAI Enterprise**, **Anthropic Claude Enterprise**, and **Notion Enterprise**
-- **[AI Consulting & Readiness Audits](https://arklabai.com/consulting)** — Architecture planning, compliance governance, and technical [AI Audits](https://arklabai.com/audit)
-- **[Agents Library](https://arklabai.com/agents-library)** — Pre-built agentic workflows and n8n automation blueprints
-- **[24/7 Support & Maintenance](https://arklabai.com/solutions/support)** — `< 1hr` response SLA, drift analytics, and continuous model optimization
+- **[Agentic Systems](https://arklabai.com/solutions/agentic-systems)**: Multi-agent workflow orchestration, customer operations, and domain-grounded automation
+- **[AI SaaS & Custom Engineering](https://arklabai.com/solutions/saas)**: Cloud-native multi-tenant SaaS, REST/GraphQL APIs, and [on-device AI mobile apps](https://arklabai.com/solutions/mobile-apps)
+- **[Enterprise Infrastructure](https://arklabai.com/enterprise)**: Dedicated support across **Odoo ERP**, **AWS** (Bedrock & SageMaker), **Google Cloud** (Vertex AI & BigQuery), **OpenAI Enterprise**, **Anthropic Claude Enterprise**, and **Notion Enterprise**
+- **[AI Consulting & Readiness Audits](https://arklabai.com/consulting)**: Architecture planning, compliance governance, and technical [AI Audits](https://arklabai.com/audit)
+- **[Agents Library](https://arklabai.com/agents-library)**: Pre-built agentic workflows and n8n automation blueprints
+- **[24/7 Support & Maintenance](https://arklabai.com/solutions/support)**: `< 1hr` response SLA, drift analytics, and continuous model optimization
 
 ---
 
