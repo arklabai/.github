@@ -52,8 +52,11 @@
 
 ## Arklab Research
 
-Our research arm ([arklabai.com/research](https://arklabai.com/research)) explores the foundational synergy between nature, humanity, and artificial intelligence across six core pillars:
+Our research arm ([arklabai.com/research](https://arklabai.com/research)) explores the foundational synergy between nature, humanity, and artificial intelligence across core research areas:
 
+- **Human-Centered AI (HCAI)**: Designing interpretable, human-aligned systems centered on human agency, trust, and real-world usability
+- **Model Optimization**: Quantization, latency reduction, and cost-efficient inference tuning for edge and cloud deployments
+- **AI Memory**: Persistent context ledgers, semantic recall, and cross-agent shared memory architectures
 - **Nature-Inspired Systems**: Translating biological patterns and swarm intelligence into decentralized AI architectures
 - **Human-AI Symbiosis**: Designing intuitive frameworks where AI amplifies human agency without cognitive overload
 - **Self-Evolving Systems**: Architectures that autonomously evaluate feedback, discover tools, and optimize execution
