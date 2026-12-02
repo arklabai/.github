@@ -20,7 +20,7 @@
 
 ## About Arklab AI
 
-**Arklab AI, Inc.** (`arklab.ai`) is an independent AI research lab and engineering firm exploring the synergy between **nature, humanity, and artificial intelligence**. Founded March 10, 2024 and bootstrapped from 5,000 BDT, we build AI products, open-source developer tools, autonomous agentic systems, and enterprise machine learning infrastructure for teams across **Finance, Healthcare, and Education**.
+**Arklab AI, Inc.** (`arklab.ai`) is an independent AI research lab and engineering firm exploring the synergy between **nature, humanity, and artificial intelligence**. Founded March 10, 2024 and bootstrapped from 5,000 BDT, we build AI products, agentic systems, and machine learning solutions that help ambitious teams solve high-stakes problems and scale faster.
 
 ---
 
@@ -50,15 +50,16 @@
 
 ---
 
-## Arklab Research & Focus Sectors
+## Arklab Research
 
-Our research arm ([arklabai.com/research](https://arklabai.com/research)) investigates **Nature-Inspired Systems**, **Human-AI Symbiosis**, **Self-Evolving Systems**, **Ethical Alignment & Safety**, **Autonomous Reasoning**, and **Decentralized Compute** across three core sectors:
+Our research arm ([arklabai.com/research](https://arklabai.com/research)) explores the foundational synergy between nature, humanity, and artificial intelligence across six core pillars:
 
-| Finance | Health | Education |
-| --- | --- | --- |
-| Quant systems & market simulations | Autonomous clinical & health agents | Person-specific adaptive learning |
-| Algorithmic trading & risk modeling | Behavioral health & symptom triage | Academic research & statistical tools |
-| Portfolio analytics & compliance tooling | HIPAA-compliant patient telemetry | Personalized curriculum & assessment |
+- **Nature-Inspired Systems**: Translating biological patterns and swarm intelligence into decentralized AI architectures
+- **Human-AI Symbiosis**: Designing intuitive frameworks where AI amplifies human agency without cognitive overload
+- **Self-Evolving Systems**: Architectures that autonomously evaluate feedback, discover tools, and optimize execution
+- **Ethical Alignment & Safety**: Deterministic safety layers, verifiable audit trails, and strict human override controls
+- **Autonomous Reasoning**: Benchmarking frontier reasoning, hierarchical memory, and contextual multi-agent recall
+- **Decentralized Compute**: Lightweight on-premise and edge orchestration for private, high-throughput agent coordination
 
 ---
 
@@ -84,8 +85,8 @@ Our research arm ([arklabai.com/research](https://arklabai.com/research)) invest
 | **Orkust** | Sustainability | Energy consumption monitoring, carbon emission forecasting, and automated ESG reporting |
 | **Travel AI** | Travel & Tourism | Conversational travel planner generating multi-destination itineraries and route optimizations |
 | **Chatply** | Compliance & Support | 24/7 AI regulatory compliance and business growth assistant |
-| **Acetdui AI** | Healthcare | Behavioral health assessment, compliance screening, and recovery support workflows |
-| **Doc On Time** | Healthcare AI | Conversational appointment booking and symptom triage assistant |
+| **Acetdui AI** | Behavioral Health | Behavioral health assessment, compliance screening, and recovery support workflows |
+| **Doc On Time** | Medical Triage | Conversational appointment booking and symptom triage assistant |
 | **Smart Desk AI** | Content Creation | Long-form video to short-form social clip conversion platform |
 
 Explore all deployments at [arklabai.com/case-studies](https://arklabai.com/case-studies).
